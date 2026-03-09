@@ -1,0 +1,22 @@
+# Python / venv
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / Cursor
+.vscode/
+.idea/
+.cursor/
+
+# Logs
+*.log
+chat_logs.jsonl
+
+# Secrets
+.env
+.env.*
+
+# Misc
+*.sqlite3
+*.db
